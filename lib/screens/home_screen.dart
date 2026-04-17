@@ -71,12 +71,12 @@ Total Files: ${files.length}
         padding: const EdgeInsets.all(16),
         child: Column(
           children: [
-            // 📦 PREVIEW UTAMA
+            // PREVIEW UTAMA
             FilePreview(file: selectedFile, info: info),
 
             const SizedBox(height: 12),
 
-            // 🔥 MULTIPLE FILE PREVIEW GRID
+            // MULTIPLE FILE PREVIEW GRID
             if (files.isNotEmpty)
               Container(
                 width: double.infinity,
@@ -161,7 +161,7 @@ Total Files: ${files.length}
                 ),
               ),
 
-            // 🎯 BUTTON GRID (NO CHANGE)
+            // BUTTON GRID (NO CHANGE)
             Expanded(
               child: GridView.count(
                 crossAxisCount: 2,
