@@ -20,13 +20,13 @@ class ActionButton extends StatelessWidget {
       child: Container(
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(16),
-          color: Colors.blue.shade50,
-          border: Border.all(color: Colors.blue.shade100),
+          color: Colors.purple.shade50,
+          border: Border.all(color: Colors.purple.shade100),
         ),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(icon, size: 32, color: Colors.blue),
+            Icon(icon, size: 32, color: Colors.purple),
             const SizedBox(height: 8),
             Text(title),
           ],
